@@ -1,0 +1,11 @@
+package module1.basic.javaconcepts;
+
+public class IfBlockDemo {
+    public static void main(String[] args) {
+        int number = 10;
+
+        if (number > 0) {
+            System.out.println("Number is Positive");
+        }
+    }
+} 

@@ -1,0 +1,14 @@
+package module1.basic.javaconcepts;
+
+public class LogicalOperatorsDemo {
+    public static void main(String[] args) {
+
+        boolean a = true;
+        boolean b = false;
+
+        System.out.println("AND  : " + (a && b));
+        System.out.println("OR   : " + (a || b));
+        System.out.println("NOT A: " + (!a));
+        System.out.println("NOT B: " + (!b));
+    }
+}
