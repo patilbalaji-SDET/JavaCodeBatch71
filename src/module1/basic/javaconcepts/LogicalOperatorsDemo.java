@@ -11,4 +11,4 @@ public class LogicalOperatorsDemo {
         System.out.println("NOT A: " + (!a));
         System.out.println("NOT B: " + (!b));
     }
-}
+} 

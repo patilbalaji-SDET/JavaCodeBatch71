@@ -12,7 +12,7 @@ public class OverLoading {
 		System.out.println("Constructor with name" + name);
 
 	}
-
+ 
 	// static method overloading
 
 	static void display() {
@@ -36,7 +36,7 @@ public class OverLoading {
 
 		// constructor overloading
 		OverLoading obj1 = new OverLoading();
-		OverLoading obj2 = new OverLoading("parameterized constructor");
+	 	OverLoading obj2 = new OverLoading("parameterized constructor");
 
 		// static method overloading
 

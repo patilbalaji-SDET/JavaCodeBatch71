@@ -6,13 +6,13 @@ class Animalll {
     }
 }
 
-class Doggg extends Animal {
+class Doggg extends Animalll {
     void bark() {
         System.out.println("Dog Barks");
     }
 }
 
-class Cat extends Animal {
+class Cat extends Animalll {
     void meow() {
         System.out.println("Cat Meows");
     }
@@ -21,7 +21,7 @@ class Cat extends Animal {
 public class HierarchicalInheritance {
     public static void main(String[] args) {
 
-        Dog d = new Dog();
+        Doggg d = new Doggg();
         Cat c = new Cat();
 
         d.eat();

@@ -39,3 +39,4 @@ public class WeekDays {
         sc.close();
     }
 }
+ 

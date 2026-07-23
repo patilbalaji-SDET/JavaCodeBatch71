@@ -12,4 +12,4 @@ public class IfElseIfDemo {
             System.out.println("Grade C");
         }
     }
-} 
+}  

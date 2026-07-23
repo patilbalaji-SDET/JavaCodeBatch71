@@ -24,3 +24,4 @@ public class MathOperations {
         sc.close();
     }
 }
+  

@@ -8,4 +8,4 @@ public class IfBlockDemo {
             System.out.println("Number is Positive");
         }
     }
-} 
+}  

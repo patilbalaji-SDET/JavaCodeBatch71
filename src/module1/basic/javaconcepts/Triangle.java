@@ -26,4 +26,4 @@ public class Triangle {
 
         sc.close();
     }
-}
+} 

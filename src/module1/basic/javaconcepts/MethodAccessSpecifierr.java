@@ -27,4 +27,4 @@ public class MethodAccessSpecifierr {
         obj.defaultMethod();
         obj.privateMethod();
     }
-}
+} 
